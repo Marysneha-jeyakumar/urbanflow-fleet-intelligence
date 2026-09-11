@@ -68,7 +68,7 @@ zone. It does not represent guaranteed passenger pickup probability.
 From the project root:
 ```bash
 pip install -r requirements.txt
-streamlit run app.py
+streamlit run dashboard/app.py
 
 ### If it does not open automatically, visit:
 http://localhost:8501
