@@ -62,9 +62,24 @@ The 98.19% figure means the recommended destination subsequently
 showed stronger observed demand pressure than the driver's current
 zone. It does not represent guaranteed passenger pickup probability.
 
-## Run the Dashboard
+## Run the UrbanFlow Dashboard
 
-Install dependencies:
-
+### Install dependencies
+From the project root:
 ```bash
 pip install -r requirements.txt
+streamlit run app.py
+
+### If it does not open automatically, visit:
+http://localhost:8501
+
+### Windows Quick Start
+After installing the dependencies, double-click:
+run_dashboard.bat
+
+### Dashboard Modules
+Executive Overview
+Fleet Balance
+Driver Repositioning
+Demand Forecast
+Mobility Insights
