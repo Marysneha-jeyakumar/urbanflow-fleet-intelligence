@@ -994,7 +994,7 @@ else:
         with c1:
 
             st.markdown(
-                f"#### 🏙 {other_cluster_name}"
+                f"####  {other_cluster_name}"
             )
 
 
@@ -1073,7 +1073,7 @@ else:
         with c2:
 
             st.markdown(
-                f"#### 🌙 {night_cluster_name}"
+                f"####  {night_cluster_name}"
             )
 
 

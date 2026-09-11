@@ -1,2 +1,2 @@
-modal,MAE,RMSE,R2,within_5_percent,within_10_percent
+model,MAE,RMSE,R2,within_5_percent,within_10_percent
 CatBoost,6.500043323632359,11.066372185078281,0.5997697210425215,60.16071410701598,82.39750222658088

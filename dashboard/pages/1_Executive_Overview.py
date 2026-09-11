@@ -58,7 +58,7 @@ st.markdown(
     .priority-card {
         background: #FFFFFF;
         border: 1px solid #E2E8F0;
-        border-left: 6px solid #DC2626;
+border: 1px solid #E2E8F0;
         border-radius: 14px;
         padding: 20px 24px;
         margin-bottom: 1rem;

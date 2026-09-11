@@ -1,4 +1,4 @@
-task,modal,MAE,RMSE,R2,evaluation_unit
+task,model,MAE,RMSE,R2,evaluation_unit
 Fare Prediction,CatBoost,6.5,11.066,0.6,Fare units
 ETA Prediction,CatBoost,4.65,7.484,0.702,Minutes
 Fleet Demand Forecast - 72h,CatBoost,26.657,38.004,0.926,Pickups per zone-hour

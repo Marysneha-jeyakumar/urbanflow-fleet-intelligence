@@ -57,7 +57,7 @@ st.markdown(
     .recommend-card {
         background: #FFFFFF;
         border: 1px solid #E2E8F0;
-        border-left: 6px solid #2563EB;
+       border: 1px solid #E2E8F0;
         border-radius: 14px;
         padding: 22px;
         margin-top: 12px;
@@ -76,7 +76,7 @@ st.markdown(
     .warning-card {
         background: #FFFFFF;
         border: 1px solid #E2E8F0;
-        border-left: 6px solid #F59E0B;
+       border: 1px solid #E2E8F0;
         border-radius: 14px;
         padding: 22px;
         margin-top: 12px;
@@ -414,7 +414,7 @@ else:
             <div class="recommend-card">
 
             <h2>
-            🎯 Best Opportunity:
+             Best Opportunity:
             {best['recommended_zone']}
             </h2>
 
@@ -844,7 +844,7 @@ with st.expander(
 
 st.caption(
     "Repositioning ETA is estimated using the existing "
-    "historical ETA modal. A production system could replace "
+    "historical ETA model. A production system could replace "
     "this with live routing, traffic and driver GPS data."
 )
 

@@ -13,6 +13,7 @@ from utils.ui import (
     render_footer,
 )
 
+
 # ============================================================
 # PAGE CONFIG
 # ============================================================
@@ -602,7 +603,7 @@ st.markdown(
     <div class="insight-card">
 
     <h2>
-    🚕 {max_zone_hour['zone_name']}
+     {max_zone_hour['zone_name']}
     </h2>
 
     <p>
@@ -835,13 +836,13 @@ st.dataframe(
 
 
 # ============================================================
-# MODAL VALIDATION
+# MODeL VALIDATION
 # ============================================================
 
 st.divider()
 
 st.markdown(
-    "### Forecast Modal Validation"
+    "### Forecast Model Validation"
 )
 
 
@@ -857,7 +858,7 @@ validation_dict = dict(
 )
 
 
-modal_r2 = (
+model_r2 = (
     validation_dict.get(
         "Demand Forecast 72h R²",
         "N/A"
@@ -865,7 +866,7 @@ modal_r2 = (
 )
 
 
-modal_mae = (
+model_mae = (
     validation_dict.get(
         "Demand Forecast 72h MAE",
         "N/A"
@@ -880,7 +881,7 @@ with v1:
 
     st.metric(
         "Recursive 72h R²",
-        modal_r2,
+        model_r2,
     )
 
 
@@ -888,7 +889,7 @@ with v2:
 
     st.metric(
         "Recursive 72h MAE",
-        modal_mae,
+        model_mae,
     )
 
 
@@ -903,7 +904,7 @@ with v3:
 
 
 st.caption(
-    "The final CatBoost demand modal achieved approximately "
+    "The final CatBoost demand model achieved approximately "
     "R² = 0.939 and MAE = 13.46 pickups during the recursive "
     "72-hour historical backtest."
 )

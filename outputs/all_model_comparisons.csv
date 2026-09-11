@@ -1,4 +1,4 @@
-task,modal,MAE,RMSE,R2
+task,model,MAE,RMSE,R2
 Fare Prediction,CatBoost,5.549,10.346,0.647
 Fare Prediction,Random Forest,5.72,10.632,0.628
 Fare Prediction,Median Baseline,11.016,18.478,-0.125
