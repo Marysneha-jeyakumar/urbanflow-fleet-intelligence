@@ -1,0 +1,9 @@
+cluster,cluster_name,time_period,pickups,dropoffs,pickup_share_pct,dropoff_share_pct
+0,Daytime & Evening Mobility Hubs,Morning,4350941,4134926,12.41,12.83
+0,Daytime & Evening Mobility Hubs,Afternoon,11712130,10578739,33.42,32.82
+0,Daytime & Evening Mobility Hubs,Evening,9835758,8707783,28.06,27.02
+0,Daytime & Evening Mobility Hubs,Night,9149082,8809008,26.1,27.33
+1,Night-Oriented Activity Zones,Morning,740230,491550,8.82,6.45
+1,Night-Oriented Activity Zones,Afternoon,1786601,1826406,21.29,23.97
+1,Night-Oriented Activity Zones,Evening,1827467,2138327,21.78,28.07
+1,Night-Oriented Activity Zones,Night,4036097,3162427,48.1,41.51

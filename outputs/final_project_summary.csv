@@ -1,0 +1,2 @@
+total_raw_taxi_records,fare_modal,fare_test_MAE,fare_test_R2,eta_modal,eta_test_MAE_minutes,eta_test_R2,fleet_modal,fleet_72h_MAE,fleet_72h_R2,mobility_clusters
+48601782,CatBoost,6.5,0.6,CatBoost,4.65,0.702,CatBoost,26.66,0.926,2

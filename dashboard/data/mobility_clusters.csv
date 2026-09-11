@@ -1,0 +1,51 @@
+loc_id,zone_name,borough_name,cluster,cluster_name,total_pickups,total_dropoffs,total_activity
+237,Upper East Side South,Manhattan,0,Daytime & Evening Mobility Hubs,2113429.0,1916867.0,4030296.0
+236,Upper East Side North,Manhattan,0,Daytime & Evening Mobility Hubs,1867732.0,1924538.0,3792270.0
+161,Midtown Center,Manhattan,0,Daytime & Evening Mobility Hubs,2023458.0,1686185.0,3709643.0
+230,Times Sq/Theatre District,Manhattan,0,Daytime & Evening Mobility Hubs,1450983.0,1399867.0,2850850.0
+162,Midtown East,Manhattan,0,Daytime & Evening Mobility Hubs,1477633.0,1267101.0,2744734.0
+170,Murray Hill,Manhattan,0,Daytime & Evening Mobility Hubs,1273860.0,1328707.0,2602567.0
+142,Lincoln Square East,Manhattan,0,Daytime & Evening Mobility Hubs,1371620.0,1214144.0,2585764.0
+186,Penn Station/Madison Sq West,Manhattan,0,Daytime & Evening Mobility Hubs,1508078.0,1031465.0,2539543.0
+132,JFK Airport,Queens,0,Daytime & Evening Mobility Hubs,2059988.0,443575.0,2503563.0
+68,East Chelsea,Manhattan,0,Daytime & Evening Mobility Hubs,1230581.0,1227513.0,2458094.0
+239,Upper West Side South,Manhattan,0,Daytime & Evening Mobility Hubs,1210667.0,1207346.0,2418013.0
+234,Union Sq,Manhattan,0,Daytime & Evening Mobility Hubs,1268407.0,1129017.0,2397424.0
+163,Midtown North,Manhattan,0,Daytime & Evening Mobility Hubs,1204941.0,1100866.0,2305807.0
+79,East Village,Manhattan,1,Night-Oriented Activity Zones,1233380.0,1069879.0,2303259.0
+48,Clinton East,Manhattan,1,Night-Oriented Activity Zones,1126233.0,1105788.0,2232021.0
+141,Lenox Hill West,Manhattan,0,Daytime & Evening Mobility Hubs,1032990.0,1155987.0,2188977.0
+164,Midtown South,Manhattan,0,Daytime & Evening Mobility Hubs,1006895.0,979088.0,1985983.0
+249,West Village,Manhattan,1,Night-Oriented Activity Zones,1041811.0,837371.0,1879182.0
+140,Lenox Hill East,Manhattan,0,Daytime & Evening Mobility Hubs,923407.0,931799.0,1855206.0
+238,Upper West Side North,Manhattan,0,Daytime & Evening Mobility Hubs,871945.0,963396.0,1835341.0
+246,West Chelsea/Hudson Yards,Manhattan,0,Daytime & Evening Mobility Hubs,874805.0,953780.0,1828585.0
+107,Gramercy,Manhattan,1,Night-Oriented Activity Zones,912247.0,882422.0,1794669.0
+263,Yorkville West,Manhattan,0,Daytime & Evening Mobility Hubs,864886.0,928898.0,1793784.0
+138,LaGuardia Airport,Queens,0,Daytime & Evening Mobility Hubs,1266236.0,457735.0,1723971.0
+229,Sutton Place/Turtle Bay North,Manhattan,0,Daytime & Evening Mobility Hubs,753991.0,910385.0,1664376.0
+231,TriBeCa/Civic Center,Manhattan,0,Daytime & Evening Mobility Hubs,672330.0,791747.0,1464077.0
+90,Flatiron,Manhattan,1,Night-Oriented Activity Zones,727735.0,676650.0,1404385.0
+262,Yorkville East,Manhattan,0,Daytime & Evening Mobility Hubs,649959.0,683811.0,1333770.0
+113,Greenwich Village North,Manhattan,1,Night-Oriented Activity Zones,671561.0,595053.0,1266614.0
+100,Garment District,Manhattan,0,Daytime & Evening Mobility Hubs,655696.0,587782.0,1243478.0
+143,Lincoln Square West,Manhattan,0,Daytime & Evening Mobility Hubs,547985.0,664791.0,1212776.0
+148,Lower East Side,Manhattan,1,Night-Oriented Activity Zones,612347.0,589095.0,1201442.0
+114,Greenwich Village South,Manhattan,1,Night-Oriented Activity Zones,691213.0,500062.0,1191275.0
+233,UN/Turtle Bay South,Manhattan,0,Daytime & Evening Mobility Hubs,516499.0,674279.0,1190778.0
+137,Kips Bay,Manhattan,0,Daytime & Evening Mobility Hubs,550358.0,629482.0,1179840.0
+43,Central Park,Manhattan,0,Daytime & Evening Mobility Hubs,620389.0,457053.0,1077442.0
+144,Little Italy/NoLiTa,Manhattan,1,Night-Oriented Activity Zones,538751.0,493785.0,1032536.0
+158,Meatpacking/West Village West,Manhattan,1,Night-Oriented Activity Zones,483823.0,495898.0,979721.0
+75,East Harlem South,Manhattan,0,Daytime & Evening Mobility Hubs,374851.0,562183.0,937034.0
+50,Clinton West,Manhattan,0,Daytime & Evening Mobility Hubs,341228.0,503667.0,844895.0
+211,SoHo,Manhattan,0,Daytime & Evening Mobility Hubs,405371.0,426708.0,832079.0
+87,Financial District North,Manhattan,1,Night-Oriented Activity Zones,351295.0,466330.0,817625.0
+151,Manhattan Valley,Manhattan,0,Daytime & Evening Mobility Hubs,381114.0,400146.0,781260.0
+13,Battery Park City,Manhattan,0,Daytime & Evening Mobility Hubs,306861.0,361940.0,668801.0
+166,Morningside Heights,Manhattan,0,Daytime & Evening Mobility Hubs,290790.0,365460.0,656250.0
+74,East Harlem North,Manhattan,0,Daytime & Evening Mobility Hubs,203156.0,366955.0,570111.0
+41,Central Harlem,Manhattan,0,Daytime & Evening Mobility Hubs,228142.0,319751.0,547893.0
+261,World Trade Center,Manhattan,0,Daytime & Evening Mobility Hubs,243851.0,253918.0,497769.0
+125,Hudson Sq,Manhattan,0,Daytime & Evening Mobility Hubs,239602.0,257764.0,497366.0
+42,Central Harlem North,Manhattan,0,Daytime & Evening Mobility Hubs,163202.0,262052.0,425254.0

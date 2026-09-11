@@ -1,0 +1,2 @@
+modal,MAE_minutes,RMSE_minutes,R2,within_5_minutes_percent,within_10_minutes_percent
+CatBoost,4.650047342175384,7.484272498973237,0.702495601199538,70.69289700558078,89.61354589642549

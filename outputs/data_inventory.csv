@@ -1,0 +1,13 @@
+file_name,rows,earliest_pickup,latest_pickup
+Urban_Flow_Analytics_Taxi_Dataset_2025-04.csv,3970553,2025-03-31 23:45:01,2025-05-01 00:48:13
+Urban_Flow_Analytics_Taxi_Dataset_2025-05.csv,4591845,2009-01-01 00:20:39,2025-06-01 00:04:31
+Urban_Flow_Analytics_Taxi_Dataset_2025-06.csv,4322960,2025-05-31 22:34:26,2025-06-30 23:59:59
+Urban_Flow_Analytics_Taxi_Dataset_2025-07.csv,3898963,2009-01-01 08:52:26,2025-07-31 23:59:59
+Urban_Flow_Analytics_Taxi_Dataset_2025-08.csv,3574091,2009-01-01 12:52:15,2025-09-01 00:00:29
+Urban_Flow_Analytics_Taxi_Dataset_2025-09.csv,4251015,2025-08-31 23:45:38,2025-10-01 00:00:11
+Urban_Flow_Analytics_Taxi_Dataset_2025-10.csv,4428699,2025-09-30 22:54:51,2025-11-01 00:32:12
+Urban_Flow_Analytics_Taxi_Dataset_2025-11.csv,4181444,2008-12-31 23:04:21,2025-11-30 23:59:59
+Urban_Flow_Analytics_Taxi_Dataset_2025-12.csv,4305006,2025-11-30 20:48:56,2025-12-31 23:59:59
+Urban_Flow_Analytics_Taxi_Dataset_2026-01.csv,3724889,2025-12-31 23:57:29,2026-02-01 00:45:01
+Urban_Flow_Analytics_Taxi_Dataset_2026-02.csv,3399866,2026-01-31 23:31:23,2026-03-01 00:51:48
+Urban_Flow_Analytics_Taxi_Dataset_2026-03.csv,3952451,2008-12-31 23:03:20,2026-04-01 00:06:25

@@ -1,0 +1,2 @@
+decision_timestamp,priority_zone,fleet_status,predicted_demand,supply_proxy,demand_pressure_gap,message
+2026-04-01,JFK Airport,Critical Demand,229,7,222,JFK Airport currently shows the largest predicted demand pressure among the monitored zones.

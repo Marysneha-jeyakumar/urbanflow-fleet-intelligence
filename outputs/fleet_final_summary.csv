@@ -1,0 +1,2 @@
+modal,validation_MAE,validation_RMSE,validation_R2,recursive_72h_MAE,recursive_72h_RMSE,recursive_72h_R2
+CatBoost,25.712199,37.30048,0.940784,26.65653009546658,38.004251270996726,0.9255541707423923

@@ -1,0 +1,6 @@
+fleet_status,zone_count
+Critical Demand,3
+High Demand,2
+Balanced,2
+Oversupplied,15
+Low Opportunity,28

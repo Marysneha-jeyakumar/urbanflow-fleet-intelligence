@@ -1,0 +1,361 @@
+pickup_hour,origin_loc_id,zone_name,predicted_pickups
+2026-04-01 00:00:00,132,JFK Airport,244
+2026-04-01 00:00:00,161,Midtown Center,64
+2026-04-01 00:00:00,186,Penn Station/Madison Sq West,51
+2026-04-01 00:00:00,236,Upper East Side North,19
+2026-04-01 00:00:00,237,Upper East Side South,37
+2026-04-01 01:00:00,132,JFK Airport,115
+2026-04-01 01:00:00,161,Midtown Center,23
+2026-04-01 01:00:00,186,Penn Station/Madison Sq West,27
+2026-04-01 01:00:00,236,Upper East Side North,7
+2026-04-01 01:00:00,237,Upper East Side South,14
+2026-04-01 02:00:00,132,JFK Airport,36
+2026-04-01 02:00:00,161,Midtown Center,9
+2026-04-01 02:00:00,186,Penn Station/Madison Sq West,14
+2026-04-01 02:00:00,236,Upper East Side North,3
+2026-04-01 02:00:00,237,Upper East Side South,7
+2026-04-01 03:00:00,132,JFK Airport,12
+2026-04-01 03:00:00,161,Midtown Center,5
+2026-04-01 03:00:00,186,Penn Station/Madison Sq West,11
+2026-04-01 03:00:00,236,Upper East Side North,4
+2026-04-01 03:00:00,237,Upper East Side South,3
+2026-04-01 04:00:00,132,JFK Airport,9
+2026-04-01 04:00:00,161,Midtown Center,7
+2026-04-01 04:00:00,186,Penn Station/Madison Sq West,12
+2026-04-01 04:00:00,236,Upper East Side North,7
+2026-04-01 04:00:00,237,Upper East Side South,5
+2026-04-01 05:00:00,132,JFK Airport,48
+2026-04-01 05:00:00,161,Midtown Center,19
+2026-04-01 05:00:00,186,Penn Station/Madison Sq West,44
+2026-04-01 05:00:00,236,Upper East Side North,22
+2026-04-01 05:00:00,237,Upper East Side South,17
+2026-04-01 06:00:00,132,JFK Airport,110
+2026-04-01 06:00:00,161,Midtown Center,46
+2026-04-01 06:00:00,186,Penn Station/Madison Sq West,112
+2026-04-01 06:00:00,236,Upper East Side North,69
+2026-04-01 06:00:00,237,Upper East Side South,47
+2026-04-01 07:00:00,132,JFK Airport,168
+2026-04-01 07:00:00,161,Midtown Center,101
+2026-04-01 07:00:00,186,Penn Station/Madison Sq West,197
+2026-04-01 07:00:00,236,Upper East Side North,206
+2026-04-01 07:00:00,237,Upper East Side South,152
+2026-04-01 08:00:00,132,JFK Airport,159
+2026-04-01 08:00:00,161,Midtown Center,150
+2026-04-01 08:00:00,186,Penn Station/Madison Sq West,262
+2026-04-01 08:00:00,236,Upper East Side North,307
+2026-04-01 08:00:00,237,Upper East Side South,255
+2026-04-01 09:00:00,132,JFK Airport,123
+2026-04-01 09:00:00,161,Midtown Center,179
+2026-04-01 09:00:00,186,Penn Station/Madison Sq West,276
+2026-04-01 09:00:00,236,Upper East Side North,328
+2026-04-01 09:00:00,237,Upper East Side South,302
+2026-04-01 10:00:00,132,JFK Airport,116
+2026-04-01 10:00:00,161,Midtown Center,202
+2026-04-01 10:00:00,186,Penn Station/Madison Sq West,247
+2026-04-01 10:00:00,236,Upper East Side North,318
+2026-04-01 10:00:00,237,Upper East Side South,331
+2026-04-01 11:00:00,132,JFK Airport,128
+2026-04-01 11:00:00,161,Midtown Center,257
+2026-04-01 11:00:00,186,Penn Station/Madison Sq West,243
+2026-04-01 11:00:00,236,Upper East Side North,315
+2026-04-01 11:00:00,237,Upper East Side South,354
+2026-04-01 12:00:00,132,JFK Airport,141
+2026-04-01 12:00:00,161,Midtown Center,297
+2026-04-01 12:00:00,186,Penn Station/Madison Sq West,219
+2026-04-01 12:00:00,236,Upper East Side North,345
+2026-04-01 12:00:00,237,Upper East Side South,382
+2026-04-01 13:00:00,132,JFK Airport,186
+2026-04-01 13:00:00,161,Midtown Center,337
+2026-04-01 13:00:00,186,Penn Station/Madison Sq West,213
+2026-04-01 13:00:00,236,Upper East Side North,330
+2026-04-01 13:00:00,237,Upper East Side South,409
+2026-04-01 14:00:00,132,JFK Airport,252
+2026-04-01 14:00:00,161,Midtown Center,367
+2026-04-01 14:00:00,186,Penn Station/Madison Sq West,188
+2026-04-01 14:00:00,236,Upper East Side North,339
+2026-04-01 14:00:00,237,Upper East Side South,466
+2026-04-01 15:00:00,132,JFK Airport,307
+2026-04-01 15:00:00,161,Midtown Center,387
+2026-04-01 15:00:00,186,Penn Station/Madison Sq West,193
+2026-04-01 15:00:00,236,Upper East Side North,342
+2026-04-01 15:00:00,237,Upper East Side South,454
+2026-04-01 16:00:00,132,JFK Airport,346
+2026-04-01 16:00:00,161,Midtown Center,433
+2026-04-01 16:00:00,186,Penn Station/Madison Sq West,189
+2026-04-01 16:00:00,236,Upper East Side North,325
+2026-04-01 16:00:00,237,Upper East Side South,438
+2026-04-01 17:00:00,132,JFK Airport,335
+2026-04-01 17:00:00,161,Midtown Center,526
+2026-04-01 17:00:00,186,Penn Station/Madison Sq West,209
+2026-04-01 17:00:00,236,Upper East Side North,337
+2026-04-01 17:00:00,237,Upper East Side South,453
+2026-04-01 18:00:00,132,JFK Airport,313
+2026-04-01 18:00:00,161,Midtown Center,575
+2026-04-01 18:00:00,186,Penn Station/Madison Sq West,208
+2026-04-01 18:00:00,236,Upper East Side North,319
+2026-04-01 18:00:00,237,Upper East Side South,432
+2026-04-01 19:00:00,132,JFK Airport,317
+2026-04-01 19:00:00,161,Midtown Center,531
+2026-04-01 19:00:00,186,Penn Station/Madison Sq West,198
+2026-04-01 19:00:00,236,Upper East Side North,245
+2026-04-01 19:00:00,237,Upper East Side South,361
+2026-04-01 20:00:00,132,JFK Airport,343
+2026-04-01 20:00:00,161,Midtown Center,581
+2026-04-01 20:00:00,186,Penn Station/Madison Sq West,189
+2026-04-01 20:00:00,236,Upper East Side North,202
+2026-04-01 20:00:00,237,Upper East Side South,335
+2026-04-01 21:00:00,132,JFK Airport,335
+2026-04-01 21:00:00,161,Midtown Center,601
+2026-04-01 21:00:00,186,Penn Station/Madison Sq West,216
+2026-04-01 21:00:00,236,Upper East Side North,173
+2026-04-01 21:00:00,237,Upper East Side South,343
+2026-04-01 22:00:00,132,JFK Airport,324
+2026-04-01 22:00:00,161,Midtown Center,391
+2026-04-01 22:00:00,186,Penn Station/Madison Sq West,232
+2026-04-01 22:00:00,236,Upper East Side North,104
+2026-04-01 22:00:00,237,Upper East Side South,229
+2026-04-01 23:00:00,132,JFK Airport,298
+2026-04-01 23:00:00,161,Midtown Center,182
+2026-04-01 23:00:00,186,Penn Station/Madison Sq West,175
+2026-04-01 23:00:00,236,Upper East Side North,47
+2026-04-01 23:00:00,237,Upper East Side South,116
+2026-04-02 00:00:00,132,JFK Airport,204
+2026-04-02 00:00:00,161,Midtown Center,71
+2026-04-02 00:00:00,186,Penn Station/Madison Sq West,110
+2026-04-02 00:00:00,236,Upper East Side North,20
+2026-04-02 00:00:00,237,Upper East Side South,54
+2026-04-02 01:00:00,132,JFK Airport,106
+2026-04-02 01:00:00,161,Midtown Center,32
+2026-04-02 01:00:00,186,Penn Station/Madison Sq West,58
+2026-04-02 01:00:00,236,Upper East Side North,8
+2026-04-02 01:00:00,237,Upper East Side South,23
+2026-04-02 02:00:00,132,JFK Airport,39
+2026-04-02 02:00:00,161,Midtown Center,10
+2026-04-02 02:00:00,186,Penn Station/Madison Sq West,26
+2026-04-02 02:00:00,236,Upper East Side North,4
+2026-04-02 02:00:00,237,Upper East Side South,10
+2026-04-02 03:00:00,132,JFK Airport,16
+2026-04-02 03:00:00,161,Midtown Center,5
+2026-04-02 03:00:00,186,Penn Station/Madison Sq West,13
+2026-04-02 03:00:00,236,Upper East Side North,4
+2026-04-02 03:00:00,237,Upper East Side South,4
+2026-04-02 04:00:00,132,JFK Airport,12
+2026-04-02 04:00:00,161,Midtown Center,8
+2026-04-02 04:00:00,186,Penn Station/Madison Sq West,14
+2026-04-02 04:00:00,236,Upper East Side North,8
+2026-04-02 04:00:00,237,Upper East Side South,6
+2026-04-02 05:00:00,132,JFK Airport,39
+2026-04-02 05:00:00,161,Midtown Center,20
+2026-04-02 05:00:00,186,Penn Station/Madison Sq West,53
+2026-04-02 05:00:00,236,Upper East Side North,22
+2026-04-02 05:00:00,237,Upper East Side South,15
+2026-04-02 06:00:00,132,JFK Airport,99
+2026-04-02 06:00:00,161,Midtown Center,49
+2026-04-02 06:00:00,186,Penn Station/Madison Sq West,117
+2026-04-02 06:00:00,236,Upper East Side North,69
+2026-04-02 06:00:00,237,Upper East Side South,43
+2026-04-02 07:00:00,132,JFK Airport,157
+2026-04-02 07:00:00,161,Midtown Center,96
+2026-04-02 07:00:00,186,Penn Station/Madison Sq West,207
+2026-04-02 07:00:00,236,Upper East Side North,182
+2026-04-02 07:00:00,237,Upper East Side South,147
+2026-04-02 08:00:00,132,JFK Airport,148
+2026-04-02 08:00:00,161,Midtown Center,144
+2026-04-02 08:00:00,186,Penn Station/Madison Sq West,257
+2026-04-02 08:00:00,236,Upper East Side North,276
+2026-04-02 08:00:00,237,Upper East Side South,237
+2026-04-02 09:00:00,132,JFK Airport,133
+2026-04-02 09:00:00,161,Midtown Center,184
+2026-04-02 09:00:00,186,Penn Station/Madison Sq West,258
+2026-04-02 09:00:00,236,Upper East Side North,311
+2026-04-02 09:00:00,237,Upper East Side South,290
+2026-04-02 10:00:00,132,JFK Airport,125
+2026-04-02 10:00:00,161,Midtown Center,212
+2026-04-02 10:00:00,186,Penn Station/Madison Sq West,248
+2026-04-02 10:00:00,236,Upper East Side North,317
+2026-04-02 10:00:00,237,Upper East Side South,328
+2026-04-02 11:00:00,132,JFK Airport,129
+2026-04-02 11:00:00,161,Midtown Center,256
+2026-04-02 11:00:00,186,Penn Station/Madison Sq West,245
+2026-04-02 11:00:00,236,Upper East Side North,321
+2026-04-02 11:00:00,237,Upper East Side South,353
+2026-04-02 12:00:00,132,JFK Airport,136
+2026-04-02 12:00:00,161,Midtown Center,308
+2026-04-02 12:00:00,186,Penn Station/Madison Sq West,225
+2026-04-02 12:00:00,236,Upper East Side North,324
+2026-04-02 12:00:00,237,Upper East Side South,378
+2026-04-02 13:00:00,132,JFK Airport,186
+2026-04-02 13:00:00,161,Midtown Center,351
+2026-04-02 13:00:00,186,Penn Station/Madison Sq West,226
+2026-04-02 13:00:00,236,Upper East Side North,329
+2026-04-02 13:00:00,237,Upper East Side South,393
+2026-04-02 14:00:00,132,JFK Airport,245
+2026-04-02 14:00:00,161,Midtown Center,388
+2026-04-02 14:00:00,186,Penn Station/Madison Sq West,200
+2026-04-02 14:00:00,236,Upper East Side North,334
+2026-04-02 14:00:00,237,Upper East Side South,439
+2026-04-02 15:00:00,132,JFK Airport,309
+2026-04-02 15:00:00,161,Midtown Center,414
+2026-04-02 15:00:00,186,Penn Station/Madison Sq West,211
+2026-04-02 15:00:00,236,Upper East Side North,336
+2026-04-02 15:00:00,237,Upper East Side South,447
+2026-04-02 16:00:00,132,JFK Airport,352
+2026-04-02 16:00:00,161,Midtown Center,446
+2026-04-02 16:00:00,186,Penn Station/Madison Sq West,205
+2026-04-02 16:00:00,236,Upper East Side North,318
+2026-04-02 16:00:00,237,Upper East Side South,435
+2026-04-02 17:00:00,132,JFK Airport,340
+2026-04-02 17:00:00,161,Midtown Center,512
+2026-04-02 17:00:00,186,Penn Station/Madison Sq West,229
+2026-04-02 17:00:00,236,Upper East Side North,327
+2026-04-02 17:00:00,237,Upper East Side South,464
+2026-04-02 18:00:00,132,JFK Airport,315
+2026-04-02 18:00:00,161,Midtown Center,556
+2026-04-02 18:00:00,186,Penn Station/Madison Sq West,241
+2026-04-02 18:00:00,236,Upper East Side North,310
+2026-04-02 18:00:00,237,Upper East Side South,436
+2026-04-02 19:00:00,132,JFK Airport,313
+2026-04-02 19:00:00,161,Midtown Center,534
+2026-04-02 19:00:00,186,Penn Station/Madison Sq West,222
+2026-04-02 19:00:00,236,Upper East Side North,253
+2026-04-02 19:00:00,237,Upper East Side South,355
+2026-04-02 20:00:00,132,JFK Airport,329
+2026-04-02 20:00:00,161,Midtown Center,536
+2026-04-02 20:00:00,186,Penn Station/Madison Sq West,199
+2026-04-02 20:00:00,236,Upper East Side North,208
+2026-04-02 20:00:00,237,Upper East Side South,314
+2026-04-02 21:00:00,132,JFK Airport,313
+2026-04-02 21:00:00,161,Midtown Center,566
+2026-04-02 21:00:00,186,Penn Station/Madison Sq West,211
+2026-04-02 21:00:00,236,Upper East Side North,187
+2026-04-02 21:00:00,237,Upper East Side South,301
+2026-04-02 22:00:00,132,JFK Airport,317
+2026-04-02 22:00:00,161,Midtown Center,436
+2026-04-02 22:00:00,186,Penn Station/Madison Sq West,249
+2026-04-02 22:00:00,236,Upper East Side North,129
+2026-04-02 22:00:00,237,Upper East Side South,248
+2026-04-02 23:00:00,132,JFK Airport,302
+2026-04-02 23:00:00,161,Midtown Center,227
+2026-04-02 23:00:00,186,Penn Station/Madison Sq West,215
+2026-04-02 23:00:00,236,Upper East Side North,64
+2026-04-02 23:00:00,237,Upper East Side South,136
+2026-04-03 00:00:00,132,JFK Airport,237
+2026-04-03 00:00:00,161,Midtown Center,105
+2026-04-03 00:00:00,186,Penn Station/Madison Sq West,147
+2026-04-03 00:00:00,236,Upper East Side North,30
+2026-04-03 00:00:00,237,Upper East Side South,68
+2026-04-03 01:00:00,132,JFK Airport,129
+2026-04-03 01:00:00,161,Midtown Center,41
+2026-04-03 01:00:00,186,Penn Station/Madison Sq West,72
+2026-04-03 01:00:00,236,Upper East Side North,10
+2026-04-03 01:00:00,237,Upper East Side South,28
+2026-04-03 02:00:00,132,JFK Airport,52
+2026-04-03 02:00:00,161,Midtown Center,13
+2026-04-03 02:00:00,186,Penn Station/Madison Sq West,29
+2026-04-03 02:00:00,236,Upper East Side North,5
+2026-04-03 02:00:00,237,Upper East Side South,10
+2026-04-03 03:00:00,132,JFK Airport,24
+2026-04-03 03:00:00,161,Midtown Center,8
+2026-04-03 03:00:00,186,Penn Station/Madison Sq West,14
+2026-04-03 03:00:00,236,Upper East Side North,4
+2026-04-03 03:00:00,237,Upper East Side South,5
+2026-04-03 04:00:00,132,JFK Airport,15
+2026-04-03 04:00:00,161,Midtown Center,10
+2026-04-03 04:00:00,186,Penn Station/Madison Sq West,15
+2026-04-03 04:00:00,236,Upper East Side North,7
+2026-04-03 04:00:00,237,Upper East Side South,6
+2026-04-03 05:00:00,132,JFK Airport,33
+2026-04-03 05:00:00,161,Midtown Center,18
+2026-04-03 05:00:00,186,Penn Station/Madison Sq West,41
+2026-04-03 05:00:00,236,Upper East Side North,19
+2026-04-03 05:00:00,237,Upper East Side South,14
+2026-04-03 06:00:00,132,JFK Airport,92
+2026-04-03 06:00:00,161,Midtown Center,46
+2026-04-03 06:00:00,186,Penn Station/Madison Sq West,92
+2026-04-03 06:00:00,236,Upper East Side North,63
+2026-04-03 06:00:00,237,Upper East Side South,37
+2026-04-03 07:00:00,132,JFK Airport,150
+2026-04-03 07:00:00,161,Midtown Center,84
+2026-04-03 07:00:00,186,Penn Station/Madison Sq West,150
+2026-04-03 07:00:00,236,Upper East Side North,139
+2026-04-03 07:00:00,237,Upper East Side South,111
+2026-04-03 08:00:00,132,JFK Airport,158
+2026-04-03 08:00:00,161,Midtown Center,123
+2026-04-03 08:00:00,186,Penn Station/Madison Sq West,183
+2026-04-03 08:00:00,236,Upper East Side North,205
+2026-04-03 08:00:00,237,Upper East Side South,184
+2026-04-03 09:00:00,132,JFK Airport,136
+2026-04-03 09:00:00,161,Midtown Center,160
+2026-04-03 09:00:00,186,Penn Station/Madison Sq West,201
+2026-04-03 09:00:00,236,Upper East Side North,240
+2026-04-03 09:00:00,237,Upper East Side South,234
+2026-04-03 10:00:00,132,JFK Airport,128
+2026-04-03 10:00:00,161,Midtown Center,201
+2026-04-03 10:00:00,186,Penn Station/Madison Sq West,208
+2026-04-03 10:00:00,236,Upper East Side North,260
+2026-04-03 10:00:00,237,Upper East Side South,276
+2026-04-03 11:00:00,132,JFK Airport,125
+2026-04-03 11:00:00,161,Midtown Center,239
+2026-04-03 11:00:00,186,Penn Station/Madison Sq West,221
+2026-04-03 11:00:00,236,Upper East Side North,286
+2026-04-03 11:00:00,237,Upper East Side South,308
+2026-04-03 12:00:00,132,JFK Airport,144
+2026-04-03 12:00:00,161,Midtown Center,280
+2026-04-03 12:00:00,186,Penn Station/Madison Sq West,217
+2026-04-03 12:00:00,236,Upper East Side North,298
+2026-04-03 12:00:00,237,Upper East Side South,346
+2026-04-03 13:00:00,132,JFK Airport,195
+2026-04-03 13:00:00,161,Midtown Center,319
+2026-04-03 13:00:00,186,Penn Station/Madison Sq West,235
+2026-04-03 13:00:00,236,Upper East Side North,307
+2026-04-03 13:00:00,237,Upper East Side South,359
+2026-04-03 14:00:00,132,JFK Airport,241
+2026-04-03 14:00:00,161,Midtown Center,361
+2026-04-03 14:00:00,186,Penn Station/Madison Sq West,209
+2026-04-03 14:00:00,236,Upper East Side North,317
+2026-04-03 14:00:00,237,Upper East Side South,395
+2026-04-03 15:00:00,132,JFK Airport,299
+2026-04-03 15:00:00,161,Midtown Center,382
+2026-04-03 15:00:00,186,Penn Station/Madison Sq West,218
+2026-04-03 15:00:00,236,Upper East Side North,326
+2026-04-03 15:00:00,237,Upper East Side South,407
+2026-04-03 16:00:00,132,JFK Airport,329
+2026-04-03 16:00:00,161,Midtown Center,420
+2026-04-03 16:00:00,186,Penn Station/Madison Sq West,215
+2026-04-03 16:00:00,236,Upper East Side North,305
+2026-04-03 16:00:00,237,Upper East Side South,392
+2026-04-03 17:00:00,132,JFK Airport,328
+2026-04-03 17:00:00,161,Midtown Center,446
+2026-04-03 17:00:00,186,Penn Station/Madison Sq West,244
+2026-04-03 17:00:00,236,Upper East Side North,312
+2026-04-03 17:00:00,237,Upper East Side South,404
+2026-04-03 18:00:00,132,JFK Airport,314
+2026-04-03 18:00:00,161,Midtown Center,444
+2026-04-03 18:00:00,186,Penn Station/Madison Sq West,262
+2026-04-03 18:00:00,236,Upper East Side North,296
+2026-04-03 18:00:00,237,Upper East Side South,386
+2026-04-03 19:00:00,132,JFK Airport,320
+2026-04-03 19:00:00,161,Midtown Center,378
+2026-04-03 19:00:00,186,Penn Station/Madison Sq West,237
+2026-04-03 19:00:00,236,Upper East Side North,239
+2026-04-03 19:00:00,237,Upper East Side South,304
+2026-04-03 20:00:00,132,JFK Airport,318
+2026-04-03 20:00:00,161,Midtown Center,329
+2026-04-03 20:00:00,186,Penn Station/Madison Sq West,205
+2026-04-03 20:00:00,236,Upper East Side North,191
+2026-04-03 20:00:00,237,Upper East Side South,256
+2026-04-03 21:00:00,132,JFK Airport,320
+2026-04-03 21:00:00,161,Midtown Center,322
+2026-04-03 21:00:00,186,Penn Station/Madison Sq West,228
+2026-04-03 21:00:00,236,Upper East Side North,175
+2026-04-03 21:00:00,237,Upper East Side South,244
+2026-04-03 22:00:00,132,JFK Airport,318
+2026-04-03 22:00:00,161,Midtown Center,307
+2026-04-03 22:00:00,186,Penn Station/Madison Sq West,253
+2026-04-03 22:00:00,236,Upper East Side North,126
+2026-04-03 22:00:00,237,Upper East Side South,233
+2026-04-03 23:00:00,132,JFK Airport,280
+2026-04-03 23:00:00,161,Midtown Center,225
+2026-04-03 23:00:00,186,Penn Station/Madison Sq West,217
+2026-04-03 23:00:00,236,Upper East Side North,80
+2026-04-03 23:00:00,237,Upper East Side South,160

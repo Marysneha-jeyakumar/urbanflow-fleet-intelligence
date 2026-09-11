@@ -1,0 +1,21 @@
+origin_loc_id,dest_loc_id,origin_zone,dest_zone,trip_count
+237,236,Upper East Side South,Upper East Side North,301532
+236,237,Upper East Side North,Upper East Side South,258572
+237,237,Upper East Side South,Upper East Side South,214271
+236,236,Upper East Side North,Upper East Side North,196494
+161,237,Midtown Center,Upper East Side South,140579
+237,161,Upper East Side South,Midtown Center,132170
+161,236,Midtown Center,Upper East Side North,112593
+132,132,JFK Airport,JFK Airport,105773
+237,162,Upper East Side South,Midtown East,105640
+142,239,Lincoln Square East,Upper West Side South,104177
+239,238,Upper West Side South,Upper West Side North,101026
+239,142,Upper West Side South,Lincoln Square East,100965
+236,161,Upper East Side North,Midtown Center,100510
+132,265,JFK Airport,Outside of NYC,98565
+141,236,Lenox Hill West,Upper East Side North,96734
+186,230,Penn Station/Madison Sq West,Times Sq/Theatre District,92728
+237,141,Upper East Side South,Lenox Hill West,90879
+236,141,Upper East Side North,Lenox Hill West,90586
+162,237,Midtown East,Upper East Side South,89182
+161,161,Midtown Center,Midtown Center,87428

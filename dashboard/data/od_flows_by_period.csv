@@ -1,0 +1,41 @@
+time_period,origin_loc_id,dest_loc_id,trip_count,origin_zone,dest_zone,rank,route
+Morning,236,161,37107,Upper East Side North,Midtown Center,1,Upper East Side North → Midtown Center
+Morning,236,237,36081,Upper East Side North,Upper East Side South,2,Upper East Side North → Upper East Side South
+Morning,237,236,34685,Upper East Side South,Upper East Side North,3,Upper East Side South → Upper East Side North
+Morning,236,236,28159,Upper East Side North,Upper East Side North,4,Upper East Side North → Upper East Side North
+Morning,237,161,27044,Upper East Side South,Midtown Center,5,Upper East Side South → Midtown Center
+Morning,236,162,24783,Upper East Side North,Midtown East,6,Upper East Side North → Midtown East
+Morning,186,234,22546,Penn Station/Madison Sq West,Union Sq,7,Penn Station/Madison Sq West → Union Sq
+Morning,186,161,22134,Penn Station/Madison Sq West,Midtown Center,8,Penn Station/Madison Sq West → Midtown Center
+Morning,237,237,22062,Upper East Side South,Upper East Side South,9,Upper East Side South → Upper East Side South
+Morning,237,162,20635,Upper East Side South,Midtown East,10,Upper East Side South → Midtown East
+Afternoon,237,236,131571,Upper East Side South,Upper East Side North,1,Upper East Side South → Upper East Side North
+Afternoon,236,237,125388,Upper East Side North,Upper East Side South,2,Upper East Side North → Upper East Side South
+Afternoon,237,237,97012,Upper East Side South,Upper East Side South,3,Upper East Side South → Upper East Side South
+Afternoon,236,236,90467,Upper East Side North,Upper East Side North,4,Upper East Side North → Upper East Side North
+Afternoon,237,161,60044,Upper East Side South,Midtown Center,5,Upper East Side South → Midtown Center
+Afternoon,161,237,58348,Midtown Center,Upper East Side South,6,Midtown Center → Upper East Side South
+Afternoon,237,162,43858,Upper East Side South,Midtown East,7,Upper East Side South → Midtown East
+Afternoon,239,142,43266,Upper West Side South,Lincoln Square East,8,Upper West Side South → Lincoln Square East
+Afternoon,141,236,41734,Lenox Hill West,Upper East Side North,9,Lenox Hill West → Upper East Side North
+Afternoon,239,238,40937,Upper West Side South,Upper West Side North,10,Upper West Side South → Upper West Side North
+Evening,237,236,87184,Upper East Side South,Upper East Side North,1,Upper East Side South → Upper East Side North
+Evening,236,237,76650,Upper East Side North,Upper East Side South,2,Upper East Side North → Upper East Side South
+Evening,237,237,63141,Upper East Side South,Upper East Side South,3,Upper East Side South → Upper East Side South
+Evening,236,236,57828,Upper East Side North,Upper East Side North,4,Upper East Side North → Upper East Side North
+Evening,161,237,48488,Midtown Center,Upper East Side South,5,Midtown Center → Upper East Side South
+Evening,161,236,39826,Midtown Center,Upper East Side North,6,Midtown Center → Upper East Side North
+Evening,142,239,33999,Lincoln Square East,Upper West Side South,7,Lincoln Square East → Upper West Side South
+Evening,239,142,33424,Upper West Side South,Lincoln Square East,8,Upper West Side South → Lincoln Square East
+Evening,237,161,32352,Upper East Side South,Midtown Center,9,Upper East Side South → Midtown Center
+Evening,239,238,30368,Upper West Side South,Upper West Side North,10,Upper West Side South → Upper West Side North
+Night,237,236,48092,Upper East Side South,Upper East Side North,1,Upper East Side South → Upper East Side North
+Night,249,79,39643,West Village,East Village,2,West Village → East Village
+Night,132,265,36716,JFK Airport,Outside of NYC,3,JFK Airport → Outside of NYC
+Night,79,79,36217,East Village,East Village,4,East Village → East Village
+Night,79,170,32475,East Village,Murray Hill,5,East Village → Murray Hill
+Night,237,237,32056,Upper East Side South,Upper East Side South,6,Upper East Side South → Upper East Side South
+Night,132,132,30056,JFK Airport,JFK Airport,7,JFK Airport → JFK Airport
+Night,79,107,29248,East Village,Gramercy,8,East Village → Gramercy
+Night,79,148,28875,East Village,Lower East Side,9,East Village → Lower East Side
+Night,79,249,28412,East Village,West Village,10,East Village → West Village

@@ -1,0 +1,51 @@
+decision_timestamp,loc_id,zone_name,borough_name,predicted_demand,supply_proxy,demand_pressure_gap,fleet_status,driver_action
+2026-04-01,132,JFK Airport,Queens,229,7,222,Critical Demand,Stay Available
+2026-04-01,138,LaGuardia Airport,Queens,106,2,104,Critical Demand,Stay Available
+2026-04-01,114,Greenwich Village South,Manhattan,59,31,28,Critical Demand,Stay Available
+2026-04-01,230,Times Sq/Theatre District,Manhattan,99,85,14,High Demand,Stay Available
+2026-04-01,249,West Village,Manhattan,73,63,10,High Demand,Stay Available
+2026-04-01,161,Midtown Center,Manhattan,55,52,3,Balanced,Maintain Position
+2026-04-01,234,Union Sq,Manhattan,57,57,0,Balanced,Maintain Position
+2026-04-01,211,SoHo,Manhattan,18,24,-6,Oversupplied,Consider Repositioning
+2026-04-01,113,Greenwich Village North,Manhattan,39,46,-7,Oversupplied,Consider Repositioning
+2026-04-01,144,Little Italy/NoLiTa,Manhattan,28,35,-7,Oversupplied,Consider Repositioning
+2026-04-01,43,Central Park,Manhattan,10,20,-10,Oversupplied,Consider Repositioning
+2026-04-01,158,Meatpacking/West Village West,Manhattan,16,30,-14,Oversupplied,Consider Repositioning
+2026-04-01,186,Penn Station/Madison Sq West,Manhattan,46,61,-15,Oversupplied,Consider Repositioning
+2026-04-01,100,Garment District,Manhattan,33,48,-15,Oversupplied,Consider Repositioning
+2026-04-01,162,Midtown East,Manhattan,39,55,-16,Oversupplied,Consider Repositioning
+2026-04-01,163,Midtown North,Manhattan,48,64,-16,Oversupplied,Consider Repositioning
+2026-04-01,137,Kips Bay,Manhattan,29,45,-16,Oversupplied,Consider Repositioning
+2026-04-01,148,Lower East Side,Manhattan,45,62,-17,Oversupplied,Consider Repositioning
+2026-04-01,48,Clinton East,Manhattan,74,94,-20,Oversupplied,Consider Repositioning
+2026-04-01,164,Midtown South,Manhattan,63,84,-21,Oversupplied,Consider Repositioning
+2026-04-01,231,TriBeCa/Civic Center,Manhattan,29,53,-24,Oversupplied,Consider Repositioning
+2026-04-01,68,East Chelsea,Manhattan,45,83,-38,Oversupplied,Consider Repositioning
+2026-04-01,125,Hudson Sq,Manhattan,6,12,-6,Low Opportunity,Consider Repositioning
+2026-04-01,13,Battery Park City,Manhattan,5,26,-21,Low Opportunity,Consider Repositioning
+2026-04-01,166,Morningside Heights,Manhattan,12,35,-23,Low Opportunity,Consider Repositioning
+2026-04-01,261,World Trade Center,Manhattan,5,29,-24,Low Opportunity,Consider Repositioning
+2026-04-01,246,West Chelsea/Hudson Yards,Manhattan,20,47,-27,Low Opportunity,Consider Repositioning
+2026-04-01,74,East Harlem North,Manhattan,6,33,-27,Low Opportunity,Consider Repositioning
+2026-04-01,50,Clinton West,Manhattan,7,37,-30,Low Opportunity,Consider Repositioning
+2026-04-01,41,Central Harlem,Manhattan,8,40,-32,Low Opportunity,Consider Repositioning
+2026-04-01,151,Manhattan Valley,Manhattan,7,41,-34,Low Opportunity,Consider Repositioning
+2026-04-01,90,Flatiron,Manhattan,29,65,-36,Low Opportunity,Consider Repositioning
+2026-04-01,42,Central Harlem North,Manhattan,4,42,-38,Low Opportunity,Consider Repositioning
+2026-04-01,140,Lenox Hill East,Manhattan,20,59,-39,Low Opportunity,Consider Repositioning
+2026-04-01,107,Gramercy,Manhattan,37,76,-39,Low Opportunity,Consider Repositioning
+2026-04-01,75,East Harlem South,Manhattan,7,53,-46,Low Opportunity,Consider Repositioning
+2026-04-01,233,UN/Turtle Bay South,Manhattan,12,59,-47,Low Opportunity,Consider Repositioning
+2026-04-01,142,Lincoln Square East,Manhattan,36,86,-50,Low Opportunity,Consider Repositioning
+2026-04-01,170,Murray Hill,Manhattan,43,98,-55,Low Opportunity,Consider Repositioning
+2026-04-01,87,Financial District North,Manhattan,11,68,-57,Low Opportunity,Consider Repositioning
+2026-04-01,237,Upper East Side South,Manhattan,32,92,-60,Low Opportunity,Consider Repositioning
+2026-04-01,141,Lenox Hill West,Manhattan,20,80,-60,Low Opportunity,Consider Repositioning
+2026-04-01,238,Upper West Side North,Manhattan,16,78,-62,Low Opportunity,Consider Repositioning
+2026-04-01,229,Sutton Place/Turtle Bay North,Manhattan,23,87,-64,Low Opportunity,Consider Repositioning
+2026-04-01,143,Lincoln Square West,Manhattan,9,73,-64,Low Opportunity,Consider Repositioning
+2026-04-01,262,Yorkville East,Manhattan,5,71,-66,Low Opportunity,Consider Repositioning
+2026-04-01,239,Upper West Side South,Manhattan,27,98,-71,Low Opportunity,Consider Repositioning
+2026-04-01,79,East Village,Manhattan,63,134,-71,Low Opportunity,Consider Repositioning
+2026-04-01,263,Yorkville West,Manhattan,16,91,-75,Low Opportunity,Consider Repositioning
+2026-04-01,236,Upper East Side North,Manhattan,16,92,-76,Low Opportunity,Consider Repositioning

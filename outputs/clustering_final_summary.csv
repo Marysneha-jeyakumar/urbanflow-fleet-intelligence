@@ -1,0 +1,5 @@
+metric,value
+Selected number of clusters,2
+Silhouette Score,0.3042
+Cluster 0,Daytime & Evening Mobility Hubs
+Cluster 1,Night-Oriented Activity Zones

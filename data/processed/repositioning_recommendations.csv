@@ -1,0 +1,130 @@
+decision_timestamp,current_loc_id,current_zone,current_borough,current_status,recommended_loc_id,recommended_zone,recommended_borough,recommended_status,target_predicted_demand,target_supply_proxy,target_demand_gap,target_demand_ratio,estimated_eta_minutes,reposition_score,final_recommendation_rank,reason
+2026-04-01,13,Battery Park City,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,26.15,3.98,1,Critical Demand; +104 demand pressure; approximately 26 min away
+2026-04-01,13,Battery Park City,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,11.39,2.46,2,Critical Demand; +28 demand pressure; approximately 11 min away
+2026-04-01,13,Battery Park City,Manhattan,Low Opportunity,249,West Village,Manhattan,High Demand,73,63,10,1.16,8.69,1.15,3,High Demand; +10 demand pressure; approximately 9 min away
+2026-04-01,41,Central Harlem,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,23.13,4.5,1,Critical Demand; +104 demand pressure; approximately 23 min away
+2026-04-01,41,Central Harlem,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,20.07,1.4,2,Critical Demand; +28 demand pressure; approximately 20 min away
+2026-04-01,41,Central Harlem,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,15.6,0.9,3,High Demand; +14 demand pressure; approximately 16 min away
+2026-04-01,42,Central Harlem North,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,16.16,6.44,1,Critical Demand; +104 demand pressure; approximately 16 min away
+2026-04-01,42,Central Harlem North,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,20.0,1.4,2,Critical Demand; +28 demand pressure; approximately 20 min away
+2026-04-01,42,Central Harlem North,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,19.58,0.72,3,High Demand; +14 demand pressure; approximately 20 min away
+2026-04-01,43,Central Park,Manhattan,Oversupplied,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,23.41,4.44,1,Critical Demand; +104 demand pressure; approximately 23 min away
+2026-04-01,43,Central Park,Manhattan,Oversupplied,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,15.5,1.81,2,Critical Demand; +28 demand pressure; approximately 16 min away
+2026-04-01,43,Central Park,Manhattan,Oversupplied,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,9.01,1.55,3,High Demand; +14 demand pressure; approximately 9 min away
+2026-04-01,48,Clinton East,Manhattan,Oversupplied,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,24.22,4.29,1,Critical Demand; +104 demand pressure; approximately 24 min away
+2026-04-01,48,Clinton East,Manhattan,Oversupplied,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,6.03,2.32,2,High Demand; +14 demand pressure; approximately 6 min away
+2026-04-01,48,Clinton East,Manhattan,Oversupplied,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,14.68,1.91,3,Critical Demand; +28 demand pressure; approximately 15 min away
+2026-04-01,50,Clinton West,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,26.37,3.94,1,Critical Demand; +104 demand pressure; approximately 26 min away
+2026-04-01,50,Clinton West,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,7.31,1.92,2,High Demand; +14 demand pressure; approximately 7 min away
+2026-04-01,50,Clinton West,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,17.06,1.64,3,Critical Demand; +28 demand pressure; approximately 17 min away
+2026-04-01,68,East Chelsea,Manhattan,Oversupplied,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,24.67,4.22,1,Critical Demand; +104 demand pressure; approximately 25 min away
+2026-04-01,68,East Chelsea,Manhattan,Oversupplied,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,10.88,2.57,2,Critical Demand; +28 demand pressure; approximately 11 min away
+2026-04-01,68,East Chelsea,Manhattan,Oversupplied,249,West Village,Manhattan,High Demand,73,63,10,1.16,6.41,1.56,3,High Demand; +10 demand pressure; approximately 6 min away
+2026-04-01,74,East Harlem North,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,13.78,7.55,1,Critical Demand; +104 demand pressure; approximately 14 min away
+2026-04-01,74,East Harlem North,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,19.57,1.43,2,Critical Demand; +28 demand pressure; approximately 20 min away
+2026-04-01,74,East Harlem North,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,16.43,0.85,3,High Demand; +14 demand pressure; approximately 16 min away
+2026-04-01,75,East Harlem South,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,18.44,5.64,1,Critical Demand; +104 demand pressure; approximately 18 min away
+2026-04-01,75,East Harlem South,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,19.88,1.41,2,Critical Demand; +28 demand pressure; approximately 20 min away
+2026-04-01,75,East Harlem South,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,14.8,0.95,3,High Demand; +14 demand pressure; approximately 15 min away
+2026-04-01,79,East Village,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,5.12,5.47,1,Critical Demand; +28 demand pressure; approximately 5 min away
+2026-04-01,79,East Village,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,22.97,4.53,2,Critical Demand; +104 demand pressure; approximately 23 min away
+2026-04-01,79,East Village,Manhattan,Low Opportunity,249,West Village,Manhattan,High Demand,73,63,10,1.16,7.67,1.3,3,High Demand; +10 demand pressure; approximately 8 min away
+2026-04-01,87,Financial District North,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,25.97,4.0,1,Critical Demand; +104 demand pressure; approximately 26 min away
+2026-04-01,87,Financial District North,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,11.47,2.44,2,Critical Demand; +28 demand pressure; approximately 11 min away
+2026-04-01,87,Financial District North,Manhattan,Low Opportunity,249,West Village,Manhattan,High Demand,73,63,10,1.16,11.9,0.84,3,High Demand; +10 demand pressure; approximately 12 min away
+2026-04-01,90,Flatiron,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,6.81,4.11,1,Critical Demand; +28 demand pressure; approximately 7 min away
+2026-04-01,90,Flatiron,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,26.59,3.91,2,Critical Demand; +104 demand pressure; approximately 27 min away
+2026-04-01,90,Flatiron,Manhattan,Low Opportunity,249,West Village,Manhattan,High Demand,73,63,10,1.16,4.91,2.0,3,High Demand; +10 demand pressure; approximately 5 min away
+2026-04-01,100,Garment District,Manhattan,Oversupplied,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,23.77,4.38,1,Critical Demand; +104 demand pressure; approximately 24 min away
+2026-04-01,100,Garment District,Manhattan,Oversupplied,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,11.73,2.39,2,Critical Demand; +28 demand pressure; approximately 12 min away
+2026-04-01,100,Garment District,Manhattan,Oversupplied,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,6.39,2.19,3,High Demand; +14 demand pressure; approximately 6 min away
+2026-04-01,107,Gramercy,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,22.51,4.62,1,Critical Demand; +104 demand pressure; approximately 23 min away
+2026-04-01,107,Gramercy,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,6.23,4.49,2,Critical Demand; +28 demand pressure; approximately 6 min away
+2026-04-01,107,Gramercy,Manhattan,Low Opportunity,249,West Village,Manhattan,High Demand,73,63,10,1.16,8.44,1.18,3,High Demand; +10 demand pressure; approximately 8 min away
+2026-04-01,113,Greenwich Village North,Manhattan,Oversupplied,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,5.14,5.45,1,Critical Demand; +28 demand pressure; approximately 5 min away
+2026-04-01,113,Greenwich Village North,Manhattan,Oversupplied,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,23.83,4.36,2,Critical Demand; +104 demand pressure; approximately 24 min away
+2026-04-01,113,Greenwich Village North,Manhattan,Oversupplied,249,West Village,Manhattan,High Demand,73,63,10,1.16,5.26,1.9,3,High Demand; +10 demand pressure; approximately 5 min away
+2026-04-01,125,Hudson Sq,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,5.0,5.6,1,Critical Demand; +28 demand pressure; approximately 5 min away
+2026-04-01,125,Hudson Sq,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,25.88,4.02,2,Critical Demand; +104 demand pressure; approximately 26 min away
+2026-04-01,125,Hudson Sq,Manhattan,Low Opportunity,249,West Village,Manhattan,High Demand,73,63,10,1.16,5.22,1.92,3,High Demand; +10 demand pressure; approximately 5 min away
+2026-04-01,137,Kips Bay,Manhattan,Oversupplied,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,19.39,5.36,1,Critical Demand; +104 demand pressure; approximately 19 min away
+2026-04-01,137,Kips Bay,Manhattan,Oversupplied,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,9.9,2.83,2,Critical Demand; +28 demand pressure; approximately 10 min away
+2026-04-01,137,Kips Bay,Manhattan,Oversupplied,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,9.82,1.43,3,High Demand; +14 demand pressure; approximately 10 min away
+2026-04-01,140,Lenox Hill East,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,19.12,5.44,1,Critical Demand; +104 demand pressure; approximately 19 min away
+2026-04-01,140,Lenox Hill East,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,16.91,1.66,2,Critical Demand; +28 demand pressure; approximately 17 min away
+2026-04-01,140,Lenox Hill East,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,13.54,1.03,3,High Demand; +14 demand pressure; approximately 14 min away
+2026-04-01,141,Lenox Hill West,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,18.65,5.58,1,Critical Demand; +104 demand pressure; approximately 19 min away
+2026-04-01,141,Lenox Hill West,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,14.92,1.88,2,Critical Demand; +28 demand pressure; approximately 15 min away
+2026-04-01,141,Lenox Hill West,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,10.82,1.29,3,High Demand; +14 demand pressure; approximately 11 min away
+2026-04-01,142,Lincoln Square East,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,23.47,4.43,1,Critical Demand; +104 demand pressure; approximately 23 min away
+2026-04-01,142,Lincoln Square East,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,6.17,2.27,2,High Demand; +14 demand pressure; approximately 6 min away
+2026-04-01,142,Lincoln Square East,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,17.6,1.59,3,Critical Demand; +28 demand pressure; approximately 18 min away
+2026-04-01,143,Lincoln Square West,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,26.53,3.92,1,Critical Demand; +104 demand pressure; approximately 27 min away
+2026-04-01,143,Lincoln Square West,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,6.56,2.13,2,High Demand; +14 demand pressure; approximately 7 min away
+2026-04-01,143,Lincoln Square West,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,19.49,1.44,3,Critical Demand; +28 demand pressure; approximately 19 min away
+2026-04-01,144,Little Italy/NoLiTa,Manhattan,Oversupplied,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,4.76,5.6,1,Critical Demand; +28 demand pressure; approximately 5 min away
+2026-04-01,144,Little Italy/NoLiTa,Manhattan,Oversupplied,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,27.58,3.77,2,Critical Demand; +104 demand pressure; approximately 28 min away
+2026-04-01,144,Little Italy/NoLiTa,Manhattan,Oversupplied,249,West Village,Manhattan,High Demand,73,63,10,1.16,6.37,1.57,3,High Demand; +10 demand pressure; approximately 6 min away
+2026-04-01,148,Lower East Side,Manhattan,Oversupplied,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,5.39,5.19,1,Critical Demand; +28 demand pressure; approximately 5 min away
+2026-04-01,148,Lower East Side,Manhattan,Oversupplied,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,20.46,5.08,2,Critical Demand; +104 demand pressure; approximately 20 min away
+2026-04-01,148,Lower East Side,Manhattan,Oversupplied,249,West Village,Manhattan,High Demand,73,63,10,1.16,8.83,1.13,3,High Demand; +10 demand pressure; approximately 9 min away
+2026-04-01,151,Manhattan Valley,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,26.03,4.0,1,Critical Demand; +104 demand pressure; approximately 26 min away
+2026-04-01,151,Manhattan Valley,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,19.62,1.43,2,Critical Demand; +28 demand pressure; approximately 20 min away
+2026-04-01,151,Manhattan Valley,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,13.23,1.06,3,High Demand; +14 demand pressure; approximately 13 min away
+2026-04-01,158,Meatpacking/West Village West,Manhattan,Oversupplied,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,26.29,3.96,1,Critical Demand; +104 demand pressure; approximately 26 min away
+2026-04-01,158,Meatpacking/West Village West,Manhattan,Oversupplied,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,8.19,3.42,2,Critical Demand; +28 demand pressure; approximately 8 min away
+2026-04-01,158,Meatpacking/West Village West,Manhattan,Oversupplied,249,West Village,Manhattan,High Demand,73,63,10,1.16,5.31,1.88,3,High Demand; +10 demand pressure; approximately 5 min away
+2026-04-01,162,Midtown East,Manhattan,Oversupplied,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,23.89,4.35,1,Critical Demand; +104 demand pressure; approximately 24 min away
+2026-04-01,162,Midtown East,Manhattan,Oversupplied,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,12.41,2.26,2,Critical Demand; +28 demand pressure; approximately 12 min away
+2026-04-01,162,Midtown East,Manhattan,Oversupplied,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,7.09,1.97,3,High Demand; +14 demand pressure; approximately 7 min away
+2026-04-01,163,Midtown North,Manhattan,Oversupplied,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,23.83,4.36,1,Critical Demand; +104 demand pressure; approximately 24 min away
+2026-04-01,163,Midtown North,Manhattan,Oversupplied,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,6.7,2.09,2,High Demand; +14 demand pressure; approximately 7 min away
+2026-04-01,163,Midtown North,Manhattan,Oversupplied,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,17.75,1.58,3,Critical Demand; +28 demand pressure; approximately 18 min away
+2026-04-01,164,Midtown South,Manhattan,Oversupplied,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,23.52,4.42,1,Critical Demand; +104 demand pressure; approximately 24 min away
+2026-04-01,164,Midtown South,Manhattan,Oversupplied,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,8.77,3.19,2,Critical Demand; +28 demand pressure; approximately 9 min away
+2026-04-01,164,Midtown South,Manhattan,Oversupplied,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,7.59,1.84,3,High Demand; +14 demand pressure; approximately 8 min away
+2026-04-01,166,Morningside Heights,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,25.7,4.05,1,Critical Demand; +104 demand pressure; approximately 26 min away
+2026-04-01,166,Morningside Heights,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,19.66,1.42,2,Critical Demand; +28 demand pressure; approximately 20 min away
+2026-04-01,166,Morningside Heights,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,16.77,0.83,3,High Demand; +14 demand pressure; approximately 17 min away
+2026-04-01,170,Murray Hill,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,18.51,5.62,1,Critical Demand; +104 demand pressure; approximately 19 min away
+2026-04-01,170,Murray Hill,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,9.9,2.83,2,Critical Demand; +28 demand pressure; approximately 10 min away
+2026-04-01,170,Murray Hill,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,7.62,1.84,3,High Demand; +14 demand pressure; approximately 8 min away
+2026-04-01,186,Penn Station/Madison Sq West,Manhattan,Oversupplied,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,27.42,3.79,1,Critical Demand; +104 demand pressure; approximately 27 min away
+2026-04-01,186,Penn Station/Madison Sq West,Manhattan,Oversupplied,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,10.17,2.75,2,Critical Demand; +28 demand pressure; approximately 10 min away
+2026-04-01,186,Penn Station/Madison Sq West,Manhattan,Oversupplied,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,8.19,1.71,3,High Demand; +14 demand pressure; approximately 8 min away
+2026-04-01,211,SoHo,Manhattan,Oversupplied,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,4.68,5.6,1,Critical Demand; +28 demand pressure; approximately 5 min away
+2026-04-01,211,SoHo,Manhattan,Oversupplied,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,26.37,3.94,2,Critical Demand; +104 demand pressure; approximately 26 min away
+2026-04-01,211,SoHo,Manhattan,Oversupplied,249,West Village,Manhattan,High Demand,73,63,10,1.16,5.19,1.93,3,High Demand; +10 demand pressure; approximately 5 min away
+2026-04-01,229,Sutton Place/Turtle Bay North,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,17.67,5.89,1,Critical Demand; +104 demand pressure; approximately 18 min away
+2026-04-01,229,Sutton Place/Turtle Bay North,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,13.9,2.01,2,Critical Demand; +28 demand pressure; approximately 14 min away
+2026-04-01,229,Sutton Place/Turtle Bay North,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,9.58,1.46,3,High Demand; +14 demand pressure; approximately 10 min away
+2026-04-01,231,TriBeCa/Civic Center,Manhattan,Oversupplied,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,27.1,3.84,1,Critical Demand; +104 demand pressure; approximately 27 min away
+2026-04-01,231,TriBeCa/Civic Center,Manhattan,Oversupplied,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,7.8,3.59,2,Critical Demand; +28 demand pressure; approximately 8 min away
+2026-04-01,231,TriBeCa/Civic Center,Manhattan,Oversupplied,249,West Village,Manhattan,High Demand,73,63,10,1.16,6.73,1.49,3,High Demand; +10 demand pressure; approximately 7 min away
+2026-04-01,233,UN/Turtle Bay South,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,18.89,5.51,1,Critical Demand; +104 demand pressure; approximately 19 min away
+2026-04-01,233,UN/Turtle Bay South,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,12.26,2.28,2,Critical Demand; +28 demand pressure; approximately 12 min away
+2026-04-01,233,UN/Turtle Bay South,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,9.19,1.52,3,High Demand; +14 demand pressure; approximately 9 min away
+2026-04-01,236,Upper East Side North,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,21.85,4.76,1,Critical Demand; +104 demand pressure; approximately 22 min away
+2026-04-01,236,Upper East Side North,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,19.61,1.43,2,Critical Demand; +28 demand pressure; approximately 20 min away
+2026-04-01,236,Upper East Side North,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,12.08,1.16,3,High Demand; +14 demand pressure; approximately 12 min away
+2026-04-01,237,Upper East Side South,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,22.55,4.61,1,Critical Demand; +104 demand pressure; approximately 23 min away
+2026-04-01,237,Upper East Side South,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,7.77,1.8,2,High Demand; +14 demand pressure; approximately 8 min away
+2026-04-01,237,Upper East Side South,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,17.1,1.64,3,Critical Demand; +28 demand pressure; approximately 17 min away
+2026-04-01,238,Upper West Side North,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,25.5,4.08,1,Critical Demand; +104 demand pressure; approximately 26 min away
+2026-04-01,238,Upper West Side North,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,19.43,1.44,2,Critical Demand; +28 demand pressure; approximately 19 min away
+2026-04-01,238,Upper West Side North,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,11.17,1.25,3,High Demand; +14 demand pressure; approximately 11 min away
+2026-04-01,239,Upper West Side South,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,23.54,4.42,1,Critical Demand; +104 demand pressure; approximately 24 min away
+2026-04-01,239,Upper West Side South,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,7.97,1.76,2,High Demand; +14 demand pressure; approximately 8 min away
+2026-04-01,239,Upper West Side South,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,19.32,1.45,3,Critical Demand; +28 demand pressure; approximately 19 min away
+2026-04-01,246,West Chelsea/Hudson Yards,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,26.77,3.88,1,Critical Demand; +104 demand pressure; approximately 27 min away
+2026-04-01,246,West Chelsea/Hudson Yards,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,12.44,2.25,2,Critical Demand; +28 demand pressure; approximately 12 min away
+2026-04-01,246,West Chelsea/Hudson Yards,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,8.67,1.61,3,High Demand; +14 demand pressure; approximately 9 min away
+2026-04-01,261,World Trade Center,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,25.99,4.0,1,Critical Demand; +104 demand pressure; approximately 26 min away
+2026-04-01,261,World Trade Center,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,10.17,2.75,2,Critical Demand; +28 demand pressure; approximately 10 min away
+2026-04-01,261,World Trade Center,Manhattan,Low Opportunity,249,West Village,Manhattan,High Demand,73,63,10,1.16,8.4,1.19,3,High Demand; +10 demand pressure; approximately 8 min away
+2026-04-01,262,Yorkville East,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,17.29,6.02,1,Critical Demand; +104 demand pressure; approximately 17 min away
+2026-04-01,262,Yorkville East,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,19.79,1.41,2,Critical Demand; +28 demand pressure; approximately 20 min away
+2026-04-01,262,Yorkville East,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,14.22,0.98,3,High Demand; +14 demand pressure; approximately 14 min away
+2026-04-01,263,Yorkville West,Manhattan,Low Opportunity,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,17.45,5.96,1,Critical Demand; +104 demand pressure; approximately 17 min away
+2026-04-01,263,Yorkville West,Manhattan,Low Opportunity,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,16.73,1.67,2,Critical Demand; +28 demand pressure; approximately 17 min away
+2026-04-01,263,Yorkville West,Manhattan,Low Opportunity,230,Times Sq/Theatre District,Manhattan,High Demand,99,85,14,1.16,11.88,1.18,3,High Demand; +14 demand pressure; approximately 12 min away

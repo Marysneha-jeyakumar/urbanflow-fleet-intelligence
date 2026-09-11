@@ -1,0 +1,14 @@
+anomaly,count,percentage
+Negative base fare,2400031,4.9382
+Zero distance with non-zero fare,1471746,3.0282
+Zero or negative duration,651610,1.3407
+Zero rider count,231578,0.4765
+Speed > 100 mph,11899,0.0245
+Drop-off before pickup,1942,0.004
+Pickup year outside 2025–2026,8,0.0
+Drop-off year outside 2025–2026,8,0.0
+Negative distance,0,0.0
+Invalid drop-off timestamp,0,0.0
+Invalid pickup timestamp,0,0.0
+Origin zone ID not found,0,0.0
+Destination zone ID not found,0,0.0

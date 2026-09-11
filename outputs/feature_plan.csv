@@ -1,0 +1,21 @@
+column,decision,reason
+provider_code,Use,Known before trip
+pickup_timestamp,Transform,Create hour/day/month features
+dropoff_timestamp,Exclude,Available after trip
+rider_count,Exclude MVP,High missing percentage
+distance_miles,Exclude,Actual distance known after travelling
+rate_class_id,Exclude,Final trip rate information
+offline_record_flag,Exclude,Operational transmission information
+origin_loc_id,Use,Pickup location known before trip
+dest_loc_id,Use,Destination known before trip
+fare_settlement_method,Exclude,Payment-related post-trip information
+base_fare,Target Fare,Fare prediction target
+surcharge_misc,Exclude,Fare component
+transit_tax,Exclude,Fare component
+driver_tip_payment,Exclude,Post-trip information
+toll_total,Exclude,Trip charge information
+service_improvement_fee,Exclude,Not required for MVP
+charge_total,Exclude,Strong target leakage
+zone_congestion_fee,Exclude,Fare component
+airport_pickup_fee,Exclude,Not required for MVP
+congestion_relief_fee,Exclude,Fare component

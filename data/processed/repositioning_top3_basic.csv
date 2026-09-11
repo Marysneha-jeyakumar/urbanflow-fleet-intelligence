@@ -1,0 +1,130 @@
+decision_timestamp,current_loc_id,current_zone,current_borough,current_status,current_predicted_demand,current_supply_proxy,current_demand_gap,recommended_loc_id,recommended_zone,recommended_borough,recommended_status,target_predicted_demand,target_supply_proxy,target_demand_gap,target_demand_ratio,demand_priority_score,recommendation_rank,reason
+2026-04-01,13,Battery Park City,Manhattan,Low Opportunity,5,26,-21,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,13,Battery Park City,Manhattan,Low Opportunity,5,26,-21,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,13,Battery Park City,Manhattan,Low Opportunity,5,26,-21,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,41,Central Harlem,Manhattan,Low Opportunity,8,40,-32,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,41,Central Harlem,Manhattan,Low Opportunity,8,40,-32,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,41,Central Harlem,Manhattan,Low Opportunity,8,40,-32,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,42,Central Harlem North,Manhattan,Low Opportunity,4,42,-38,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,42,Central Harlem North,Manhattan,Low Opportunity,4,42,-38,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,42,Central Harlem North,Manhattan,Low Opportunity,4,42,-38,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,43,Central Park,Manhattan,Oversupplied,10,20,-10,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,43,Central Park,Manhattan,Oversupplied,10,20,-10,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,43,Central Park,Manhattan,Oversupplied,10,20,-10,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,48,Clinton East,Manhattan,Oversupplied,74,94,-20,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,48,Clinton East,Manhattan,Oversupplied,74,94,-20,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,48,Clinton East,Manhattan,Oversupplied,74,94,-20,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,50,Clinton West,Manhattan,Low Opportunity,7,37,-30,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,50,Clinton West,Manhattan,Low Opportunity,7,37,-30,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,50,Clinton West,Manhattan,Low Opportunity,7,37,-30,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,68,East Chelsea,Manhattan,Oversupplied,45,83,-38,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,68,East Chelsea,Manhattan,Oversupplied,45,83,-38,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,68,East Chelsea,Manhattan,Oversupplied,45,83,-38,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,74,East Harlem North,Manhattan,Low Opportunity,6,33,-27,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,74,East Harlem North,Manhattan,Low Opportunity,6,33,-27,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,74,East Harlem North,Manhattan,Low Opportunity,6,33,-27,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,75,East Harlem South,Manhattan,Low Opportunity,7,53,-46,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,75,East Harlem South,Manhattan,Low Opportunity,7,53,-46,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,75,East Harlem South,Manhattan,Low Opportunity,7,53,-46,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,79,East Village,Manhattan,Low Opportunity,63,134,-71,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,79,East Village,Manhattan,Low Opportunity,63,134,-71,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,79,East Village,Manhattan,Low Opportunity,63,134,-71,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,87,Financial District North,Manhattan,Low Opportunity,11,68,-57,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,87,Financial District North,Manhattan,Low Opportunity,11,68,-57,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,87,Financial District North,Manhattan,Low Opportunity,11,68,-57,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,90,Flatiron,Manhattan,Low Opportunity,29,65,-36,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,90,Flatiron,Manhattan,Low Opportunity,29,65,-36,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,90,Flatiron,Manhattan,Low Opportunity,29,65,-36,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,100,Garment District,Manhattan,Oversupplied,33,48,-15,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,100,Garment District,Manhattan,Oversupplied,33,48,-15,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,100,Garment District,Manhattan,Oversupplied,33,48,-15,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,107,Gramercy,Manhattan,Low Opportunity,37,76,-39,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,107,Gramercy,Manhattan,Low Opportunity,37,76,-39,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,107,Gramercy,Manhattan,Low Opportunity,37,76,-39,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,113,Greenwich Village North,Manhattan,Oversupplied,39,46,-7,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,113,Greenwich Village North,Manhattan,Oversupplied,39,46,-7,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,113,Greenwich Village North,Manhattan,Oversupplied,39,46,-7,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,125,Hudson Sq,Manhattan,Low Opportunity,6,12,-6,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,125,Hudson Sq,Manhattan,Low Opportunity,6,12,-6,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,125,Hudson Sq,Manhattan,Low Opportunity,6,12,-6,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,137,Kips Bay,Manhattan,Oversupplied,29,45,-16,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,137,Kips Bay,Manhattan,Oversupplied,29,45,-16,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,137,Kips Bay,Manhattan,Oversupplied,29,45,-16,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,140,Lenox Hill East,Manhattan,Low Opportunity,20,59,-39,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,140,Lenox Hill East,Manhattan,Low Opportunity,20,59,-39,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,140,Lenox Hill East,Manhattan,Low Opportunity,20,59,-39,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,141,Lenox Hill West,Manhattan,Low Opportunity,20,80,-60,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,141,Lenox Hill West,Manhattan,Low Opportunity,20,80,-60,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,141,Lenox Hill West,Manhattan,Low Opportunity,20,80,-60,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,142,Lincoln Square East,Manhattan,Low Opportunity,36,86,-50,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,142,Lincoln Square East,Manhattan,Low Opportunity,36,86,-50,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,142,Lincoln Square East,Manhattan,Low Opportunity,36,86,-50,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,143,Lincoln Square West,Manhattan,Low Opportunity,9,73,-64,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,143,Lincoln Square West,Manhattan,Low Opportunity,9,73,-64,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,143,Lincoln Square West,Manhattan,Low Opportunity,9,73,-64,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,144,Little Italy/NoLiTa,Manhattan,Oversupplied,28,35,-7,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,144,Little Italy/NoLiTa,Manhattan,Oversupplied,28,35,-7,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,144,Little Italy/NoLiTa,Manhattan,Oversupplied,28,35,-7,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,148,Lower East Side,Manhattan,Oversupplied,45,62,-17,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,148,Lower East Side,Manhattan,Oversupplied,45,62,-17,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,148,Lower East Side,Manhattan,Oversupplied,45,62,-17,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,151,Manhattan Valley,Manhattan,Low Opportunity,7,41,-34,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,151,Manhattan Valley,Manhattan,Low Opportunity,7,41,-34,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,151,Manhattan Valley,Manhattan,Low Opportunity,7,41,-34,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,158,Meatpacking/West Village West,Manhattan,Oversupplied,16,30,-14,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,158,Meatpacking/West Village West,Manhattan,Oversupplied,16,30,-14,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,158,Meatpacking/West Village West,Manhattan,Oversupplied,16,30,-14,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,162,Midtown East,Manhattan,Oversupplied,39,55,-16,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,162,Midtown East,Manhattan,Oversupplied,39,55,-16,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,162,Midtown East,Manhattan,Oversupplied,39,55,-16,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,163,Midtown North,Manhattan,Oversupplied,48,64,-16,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,163,Midtown North,Manhattan,Oversupplied,48,64,-16,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,163,Midtown North,Manhattan,Oversupplied,48,64,-16,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,164,Midtown South,Manhattan,Oversupplied,63,84,-21,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,164,Midtown South,Manhattan,Oversupplied,63,84,-21,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,164,Midtown South,Manhattan,Oversupplied,63,84,-21,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,166,Morningside Heights,Manhattan,Low Opportunity,12,35,-23,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,166,Morningside Heights,Manhattan,Low Opportunity,12,35,-23,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,166,Morningside Heights,Manhattan,Low Opportunity,12,35,-23,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,170,Murray Hill,Manhattan,Low Opportunity,43,98,-55,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,170,Murray Hill,Manhattan,Low Opportunity,43,98,-55,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,170,Murray Hill,Manhattan,Low Opportunity,43,98,-55,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,186,Penn Station/Madison Sq West,Manhattan,Oversupplied,46,61,-15,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,186,Penn Station/Madison Sq West,Manhattan,Oversupplied,46,61,-15,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,186,Penn Station/Madison Sq West,Manhattan,Oversupplied,46,61,-15,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,211,SoHo,Manhattan,Oversupplied,18,24,-6,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,211,SoHo,Manhattan,Oversupplied,18,24,-6,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,211,SoHo,Manhattan,Oversupplied,18,24,-6,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,229,Sutton Place/Turtle Bay North,Manhattan,Low Opportunity,23,87,-64,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,229,Sutton Place/Turtle Bay North,Manhattan,Low Opportunity,23,87,-64,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,229,Sutton Place/Turtle Bay North,Manhattan,Low Opportunity,23,87,-64,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,231,TriBeCa/Civic Center,Manhattan,Oversupplied,29,53,-24,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,231,TriBeCa/Civic Center,Manhattan,Oversupplied,29,53,-24,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,231,TriBeCa/Civic Center,Manhattan,Oversupplied,29,53,-24,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,233,UN/Turtle Bay South,Manhattan,Low Opportunity,12,59,-47,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,233,UN/Turtle Bay South,Manhattan,Low Opportunity,12,59,-47,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,233,UN/Turtle Bay South,Manhattan,Low Opportunity,12,59,-47,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,236,Upper East Side North,Manhattan,Low Opportunity,16,92,-76,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,236,Upper East Side North,Manhattan,Low Opportunity,16,92,-76,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,236,Upper East Side North,Manhattan,Low Opportunity,16,92,-76,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,237,Upper East Side South,Manhattan,Low Opportunity,32,92,-60,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,237,Upper East Side South,Manhattan,Low Opportunity,32,92,-60,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,237,Upper East Side South,Manhattan,Low Opportunity,32,92,-60,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,238,Upper West Side North,Manhattan,Low Opportunity,16,78,-62,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,238,Upper West Side North,Manhattan,Low Opportunity,16,78,-62,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,238,Upper West Side North,Manhattan,Low Opportunity,16,78,-62,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,239,Upper West Side South,Manhattan,Low Opportunity,27,98,-71,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,239,Upper West Side South,Manhattan,Low Opportunity,27,98,-71,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,239,Upper West Side South,Manhattan,Low Opportunity,27,98,-71,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,246,West Chelsea/Hudson Yards,Manhattan,Low Opportunity,20,47,-27,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,246,West Chelsea/Hudson Yards,Manhattan,Low Opportunity,20,47,-27,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,246,West Chelsea/Hudson Yards,Manhattan,Low Opportunity,20,47,-27,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,261,World Trade Center,Manhattan,Low Opportunity,5,29,-24,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,261,World Trade Center,Manhattan,Low Opportunity,5,29,-24,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,261,World Trade Center,Manhattan,Low Opportunity,5,29,-24,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,262,Yorkville East,Manhattan,Low Opportunity,5,71,-66,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,262,Yorkville East,Manhattan,Low Opportunity,5,71,-66,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,262,Yorkville East,Manhattan,Low Opportunity,5,71,-66,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure
+2026-04-01,263,Yorkville West,Manhattan,Low Opportunity,16,91,-75,132,JFK Airport,Queens,Critical Demand,229,7,222,32.71,222,1,Critical Demand with +222 passenger demand pressure
+2026-04-01,263,Yorkville West,Manhattan,Low Opportunity,16,91,-75,138,LaGuardia Airport,Queens,Critical Demand,106,2,104,53.0,104,2,Critical Demand with +104 passenger demand pressure
+2026-04-01,263,Yorkville West,Manhattan,Low Opportunity,16,91,-75,114,Greenwich Village South,Manhattan,Critical Demand,59,31,28,1.9,28,3,Critical Demand with +28 passenger demand pressure

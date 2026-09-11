@@ -1,0 +1,6 @@
+metric,value
+Demand Forecast 72h R²,0.939
+Demand Forecast 72h MAE,13.46
+Historical Recommendations Tested,2430.0
+Recommendation Support Rate (%),98.19
+Average Opportunity Improvement,148.14

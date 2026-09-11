@@ -1,0 +1,51 @@
+loc_id,zone_name,borough_name,pickups
+237,Upper East Side South,Manhattan,2113429
+132,JFK Airport,Queens,2059988
+161,Midtown Center,Manhattan,2023458
+236,Upper East Side North,Manhattan,1867732
+186,Penn Station/Madison Sq West,Manhattan,1508078
+162,Midtown East,Manhattan,1477633
+230,Times Sq/Theatre District,Manhattan,1450982
+142,Lincoln Square East,Manhattan,1371620
+170,Murray Hill,Manhattan,1273860
+234,Union Sq,Manhattan,1268407
+138,LaGuardia Airport,Queens,1266236
+79,East Village,Manhattan,1233380
+68,East Chelsea,Manhattan,1230581
+239,Upper West Side South,Manhattan,1210667
+163,Midtown North,Manhattan,1204941
+48,Clinton East,Manhattan,1126232
+249,West Village,Manhattan,1041811
+141,Lenox Hill West,Manhattan,1032990
+164,Midtown South,Manhattan,1006895
+140,Lenox Hill East,Manhattan,923407
+107,Gramercy,Manhattan,912247
+246,West Chelsea/Hudson Yards,Manhattan,874805
+238,Upper West Side North,Manhattan,871944
+263,Yorkville West,Manhattan,864886
+229,Sutton Place/Turtle Bay North,Manhattan,753990
+90,Flatiron,Manhattan,727735
+114,Greenwich Village South,Manhattan,691213
+231,TriBeCa/Civic Center,Manhattan,672330
+113,Greenwich Village North,Manhattan,671561
+100,Garment District,Manhattan,655696
+262,Yorkville East,Manhattan,649959
+43,Central Park,Manhattan,620387
+148,Lower East Side,Manhattan,612347
+137,Kips Bay,Manhattan,550358
+143,Lincoln Square West,Manhattan,547985
+144,Little Italy/NoLiTa,Manhattan,538751
+233,UN/Turtle Bay South,Manhattan,516499
+158,Meatpacking/West Village West,Manhattan,483823
+211,SoHo,Manhattan,405371
+151,Manhattan Valley,Manhattan,381114
+75,East Harlem South,Manhattan,374851
+87,Financial District North,Manhattan,351295
+50,Clinton West,Manhattan,341228
+13,Battery Park City,Manhattan,306861
+166,Morningside Heights,Manhattan,290790
+261,World Trade Center,Manhattan,243851
+125,Hudson Sq,Manhattan,239602
+41,Central Harlem,Manhattan,228142
+74,East Harlem North,Manhattan,203156
+42,Central Harlem North,Manhattan,163202

@@ -1,0 +1,8 @@
+issue,affected_rows,percentage,handling
+Negative base fare,2400031,4.9382,Filtered from Fare Prediction
+Zero distance with non-zero fare,1471746,3.0282,Filtered from Fare and ETA
+Zero / negative duration,651610,1.3407,Filtered from ETA
+Zero rider count,231578,0.4765,Converted to missing
+Speed above 100 mph,11899,0.0245,Filtered from ETA
+Drop-off before pickup,1942,0.004,Covered by invalid duration filtering
+Clearly abnormal year,8,0.0,Filtered

@@ -1,0 +1,7 @@
+anomaly,action,reason
+Negative base fare,Filter for Fare Prediction,Invalid/unreliable target for upfront fare prediction
+Zero distance with non-zero fare,Pending inspection,Distance and fare appear inconsistent
+Zero rider count,Convert to missing,Preserve valid trip while marking unreliable rider count
+Zero or negative duration,Filter for ETA,Invalid trip duration
+Speed > 100 mph,Filter for ETA,Implausible average urban taxi speed
+Abnormal year,Filter,Outside expected dataset period

@@ -1,0 +1,10 @@
+task,modal,MAE,RMSE,R2
+Fare Prediction,CatBoost,5.549,10.346,0.647
+Fare Prediction,Random Forest,5.72,10.632,0.628
+Fare Prediction,Median Baseline,11.016,18.478,-0.125
+ETA Prediction,CatBoost,4.607,7.205,0.708
+ETA Prediction,Random Forest,5.468,8.781,0.566
+ETA Prediction,Median Baseline,8.798,13.631,-0.047
+Fleet Demand,CatBoost,25.712,37.3,0.941
+Fleet Demand,Same Hour Last Week,46.664,76.933,0.748
+Fleet Demand,Same Hour Yesterday,53.814,86.284,0.683

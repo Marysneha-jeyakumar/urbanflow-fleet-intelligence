@@ -1,0 +1,5 @@
+decision_timestamp,critical,high_demand,balanced,oversupplied,low_opportunity
+2026-02-04 08:00:00,32,7,6,4,1
+2026-02-06 18:00:00,9,19,17,4,1
+2026-02-07 23:00:00,10,10,8,14,8
+2026-02-08 03:00:00,5,4,5,9,27

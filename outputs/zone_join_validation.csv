@@ -1,0 +1,5 @@
+check,value
+Rows before join,100000
+Rows after zone joins,100000
+Unmatched origin zones,0
+Unmatched destination zones,0

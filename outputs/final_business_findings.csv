@@ -1,0 +1,6 @@
+area,finding,business_implication
+Fare Prediction,Origin and destination information were the strongest predictors of base fare.,Pre-trip pricing should strongly consider the requested route and pickup/drop-off location.
+ETA Prediction,Origin-destination pair and pickup hour were major predictors of trip duration.,ETA estimates should account for route-specific and time-of-day travel patterns.
+Fleet Demand,"Recent demand, weekly demand patterns and hour of day strongly influenced future pickup volume.",Fleet positioning should adapt dynamically using recent and recurring hourly demand.
+Hotspots,"Taxi activity was concentrated around Upper East Side, Midtown, JFK Airport and other high-volume zones.",High-demand hubs should receive sufficient fleet availability during their peak periods.
+Mobility Clustering,Two broad mobility patterns were identified: daytime/evening hubs and night-oriented activity zones.,Fleet allocation can shift from commercial and transport hubs toward nightlife-oriented zones later in the day.

@@ -1,0 +1,7 @@
+task,split,rows
+Fare,Train,450000
+Fare,Validation,50000
+Fare,Test,99999
+ETA,Train,449924
+ETA,Validation,49996
+ETA,Test,99986
