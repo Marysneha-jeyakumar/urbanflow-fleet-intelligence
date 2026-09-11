@@ -52,3 +52,10 @@ data/raw/
 dist/
 build/
 *.egg-info/
+
+# CatBoost generated training logs
+notebooks/catboost_info/
+
+# Large generated datasets
+data/processed/
+data/splits/
